@@ -1,0 +1,6 @@
+{
+  "name": "AURA ROASTERS",
+  "description": "Small-batch single-origin coffee, velvet espresso blends, and precision brewing gear roasted to order. Order fresh beans or join the Aura Subscription Club.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
